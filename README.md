@@ -1,1 +1,3 @@
-# 3-1-6
+# React + TypeScript + Vite
+
+## Проверяемое задание «Compound Components»
